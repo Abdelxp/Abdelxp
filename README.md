@@ -16,6 +16,9 @@
 - 👨‍💻 Systems Engineer constantly exploring new programming languages, tools, and IDEs.
 - 🚀 Passionate about learning how software works under the hood and building modern, efficient solutions.
 - 🎧 Driven by code and high-BPM Techno  — always up for coding sessions or hanging out with friends!
+   <p align="center">
+  🌐 Portfolio: <a href="https://tu-portafolio.com">https://tu-portafolio.com</a>
+</p>
 
 ## 🛠 &nbsp;Tech Stack
 
